@@ -1,0 +1,25 @@
+.sidebar-link {
+    color: #333;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+
+.sidebar-link:hover {
+    background-color: #d7dbdf;
+    color: #000000;
+    transform: translateX(5px);
+}
+
+.sidebar-link.active {
+    background-color: #a3cdf7 !important;
+    color: #164780 !important;
+}
+
+.sidebar-link.active:hover {
+    background-color: #84b0db !important;
+    color: #164780 !important;
+    transform: translateX(5px);
+}
+
+
